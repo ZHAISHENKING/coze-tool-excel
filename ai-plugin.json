@@ -1,0 +1,19 @@
+{
+  "schema_version": "v2",
+  "name_for_human": "JSON转Excel插件",
+  "name_for_model": "json_to_excel_converter",
+  "description_for_human": "将固定格式的JSON数据转换为Excel文件并支持导出的Coze插件",
+  "description_for_model": "A plugin that converts structured JSON data to Excel files and provides export functionality",
+  "logo": {
+    "url": "https://example.com/logo.png"
+  },
+  "contact_email": "developer@example.com",
+  "legal_info_url": "https://example.com/legal",
+  "api": {
+    "type": "openapi",
+    "url": "/openapi.json"
+  },
+  "auth": {
+    "type": "none"
+  }
+}
